@@ -1,0 +1,55 @@
+# Fichiers spécifiques au projet global
+
+# Logs
+*.log
+
+# IDE & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# Documentation builds
+/docs/build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary
+tmp/
+temp/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Database dumps (ne pas versionner les dumps)
+*.sql.gz
+*.sql.zip
+backups/
+
+# Notes personnelles
+notes.txt
+TODO.txt
+NOTES.md

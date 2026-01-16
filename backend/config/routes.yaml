@@ -1,0 +1,5 @@
+# config/routes.yaml
+api:
+    resource: '../src/Controller/'
+    type: attribute
+    prefix: /api
